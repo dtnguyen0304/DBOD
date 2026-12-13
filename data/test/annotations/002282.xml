@@ -1,0 +1,18 @@
+<annotation>
+  <filename>002282.jpg</filename>
+  <size>
+    <width>500</width>
+    <height>375</height>
+    <depth>3</depth>
+  </size>
+  <object>
+    <name>tvmonitor</name>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>155</xmin>
+      <ymin>203</ymin>
+      <xmax>259</xmax>
+      <ymax>312</ymax>
+    </bndbox>
+  </object>
+</annotation>

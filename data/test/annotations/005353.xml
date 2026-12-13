@@ -1,0 +1,18 @@
+<annotation>
+  <filename>005353.jpg</filename>
+  <size>
+    <width>500</width>
+    <height>333</height>
+    <depth>3</depth>
+  </size>
+  <object>
+    <name>sofa</name>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>1</xmin>
+      <ymin>98</ymin>
+      <xmax>500</xmax>
+      <ymax>300</ymax>
+    </bndbox>
+  </object>
+</annotation>

@@ -1,0 +1,18 @@
+<annotation>
+  <filename>005787.jpg</filename>
+  <size>
+    <width>375</width>
+    <height>500</height>
+    <depth>3</depth>
+  </size>
+  <object>
+    <name>motorbike</name>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>3</xmin>
+      <ymin>168</ymin>
+      <xmax>319</xmax>
+      <ymax>457</ymax>
+    </bndbox>
+  </object>
+</annotation>

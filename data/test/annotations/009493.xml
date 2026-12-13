@@ -1,0 +1,28 @@
+<annotation>
+  <filename>009493.jpg</filename>
+  <size>
+    <width>500</width>
+    <height>375</height>
+    <depth>3</depth>
+  </size>
+  <object>
+    <name>bicycle</name>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>39</xmin>
+      <ymin>189</ymin>
+      <xmax>316</xmax>
+      <ymax>330</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>16</xmin>
+      <ymin>123</ymin>
+      <xmax>192</xmax>
+      <ymax>291</ymax>
+    </bndbox>
+  </object>
+</annotation>

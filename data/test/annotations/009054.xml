@@ -1,0 +1,18 @@
+<annotation>
+  <filename>009054.jpg</filename>
+  <size>
+    <width>242</width>
+    <height>500</height>
+    <depth>3</depth>
+  </size>
+  <object>
+    <name>bird</name>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>92</xmin>
+      <ymin>301</ymin>
+      <xmax>185</xmax>
+      <ymax>383</ymax>
+    </bndbox>
+  </object>
+</annotation>

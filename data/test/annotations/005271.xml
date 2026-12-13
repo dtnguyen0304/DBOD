@@ -1,0 +1,18 @@
+<annotation>
+  <filename>005271.jpg</filename>
+  <size>
+    <width>500</width>
+    <height>333</height>
+    <depth>3</depth>
+  </size>
+  <object>
+    <name>bus</name>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>103</xmin>
+      <ymin>73</ymin>
+      <xmax>375</xmax>
+      <ymax>296</ymax>
+    </bndbox>
+  </object>
+</annotation>

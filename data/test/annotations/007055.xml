@@ -1,0 +1,18 @@
+<annotation>
+  <filename>007055.jpg</filename>
+  <size>
+    <width>500</width>
+    <height>379</height>
+    <depth>3</depth>
+  </size>
+  <object>
+    <name>horse</name>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>52</xmin>
+      <ymin>48</ymin>
+      <xmax>446</xmax>
+      <ymax>338</ymax>
+    </bndbox>
+  </object>
+</annotation>
