@@ -1,7 +1,5 @@
 # DBOD: Drift-Budgeted Source-Free Few-Shot Object Detection
 
-Code for the CVPR 2027 submission "DBOD: Drift-Budgeted Source-Free Few-Shot Object Detection" (anonymous).
-
 DBOD adds new classes to a trained object detector from a few labelled images per class, without access to the data
 the detector was trained on. It fine-tunes the detector on the few labelled images while keeping the drift of the
 original (base) classes' outputs within a budget ε, and guides the features of the new objects with exemplar vectors
@@ -129,7 +127,7 @@ The paper's VOC results use the full VOC2007 test set (4,952 images) and the sta
 `DBOD.evaluate(model, folder, image_list=ids)`. Results vary from run to run by about the seed-to-seed spread reported
 in the supplementary material.
 
-**Random K-shot samples (supplementary material, Sec. C.4).** The same commands, with no other change, give the
+**Random K-shot samples (appendix, Sec. C.4).** The same commands, with no other change, give the
 sample study: each K-shot set includes 5 random samples, `vocsplit/seed1` to `seed5` (`box_{K}shot_{class}_train.txt`), instead of the standard seed-0 list, at
 K = 1 and K = 10. For each list,
 convert it to the folder layout above and train with training seed 0: YOLO11s with `DBOD.py train --eps 0.5`, and
