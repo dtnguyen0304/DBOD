@@ -1,0 +1,5 @@
+bird
+bus
+cow
+motorbike
+sofa
