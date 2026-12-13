@@ -1,0 +1,10 @@
+torch>=2.1
+torchvision
+ultralytics==8.4.191
+timm>=1.0
+opencv-python
+numpy
+matplotlib
+# Deformable DETR (DBOD_DETR.py) only:
+transformers>=5.0
+scipy
