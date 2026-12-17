@@ -135,6 +135,20 @@ Deformable DETR with `DBOD_DETR.py train --mu M` for M in {0.316, 1, 3.16}. The 
 the nAP50 of a model minus the nAP50 of the LwF trade-off curve (its Pareto front, linearly interpolated) at the
 model's bAP50, on VOC2007 test.
 
+## Citation
+
+```bibtex
+@misc{nguyen2026dbod,
+  title         = {{DBOD}: Drift-Budgeted Source-Free Few-Shot Object Detection},
+  author        = {Nguyen, Duc Thanh},
+  year          = {2026},
+  eprint        = {2612.20793},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.20793}
+}
+```
+
 ## License
 
 This code builds on [Ultralytics](https://github.com/ultralytics/ultralytics) (AGPL-3.0) and is released under the same
